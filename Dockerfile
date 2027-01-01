@@ -12,7 +12,7 @@ RUN apt-get -y install checkinstall \
 	libssl-dev
 RUN apt-get clean
 
-ADD http://nginx.org/download/nginx-1.10.0.tar.gz /root/build/
+ADD https://nginx.org/download/nginx-1.10.0.tar.gz /root/build/
 WORKDIR /root/build
 RUN tar -xf nginx-1.10.0.tar.gz
 
